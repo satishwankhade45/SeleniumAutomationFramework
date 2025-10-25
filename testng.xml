@@ -1,0 +1,7 @@
+<suite name="loginSutie">
+    <test name="loginTeste">
+        <classes>
+            <class name="com.auto.test.LoginTaste"/>
+        </classes>
+    </test>
+</suite>
